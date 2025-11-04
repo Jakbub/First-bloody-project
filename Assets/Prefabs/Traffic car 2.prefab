@@ -10,8 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1130158217935317637}
   - component: {fileID: 9055783534001286135}
-  - component: {fileID: 4854061727224619993}
   - component: {fileID: 3394571048945402354}
+  - component: {fileID: -4450258796140775548}
   m_Layer: 0
   m_Name: Traffic car 2
   m_TagString: Untagged
@@ -92,19 +92,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &4854061727224619993
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6754844598354075313}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9b30124d534b2fb47a665dbe190d05c2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  fallspeed: 1
 --- !u!61 &3394571048945402354
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -151,3 +138,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.05, y: 2.91}
   m_EdgeRadius: 0
+--- !u!114 &-4450258796140775548
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6754844598354075313}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe9b0bbcedaca49408205daae7f0509b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CarMovement
+  fallspeed: 0.8
