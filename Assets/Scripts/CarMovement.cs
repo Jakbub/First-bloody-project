@@ -16,4 +16,9 @@ public class CarMovement : MonoBehaviour
         Vector2 movement = Vector2.down * fallspeed;
         transform.Translate(movement * fallspeed * Time.deltaTime);
     }
+
+        void OnTriggerEnter2D(Collider2D collision)
+    {
+        Destroy(this.gameObject);
+    }
 }

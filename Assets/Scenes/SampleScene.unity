@@ -343,8 +343,8 @@ MonoBehaviour:
   - {fileID: 1502868541}
   - {fileID: 1131467257}
   - {fileID: 1594026461}
-  spawnInterval: 0.5
-  minDistanceBetweenCars: 0.5
+  spawnInterval: 0.1
+  minDistanceBetweenCars: 0.8
 --- !u!4 &495039013
 Transform:
   m_ObjectHideFlags: 0
@@ -603,6 +603,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   speed: 1.5
+  boomPrefab: {fileID: 1052859802758272, guid: 7e5c5b1c1b18764459c69710c7dc4adc, type: 3}
 --- !u!61 &598663827
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -633,7 +634,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
