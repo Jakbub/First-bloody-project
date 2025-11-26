@@ -1,7 +1,12 @@
 using UnityEngine;
 
 public class CarMovement : MonoBehaviour
+
+
+
 {
+
+    private bool isMoving = true;
 
     [SerializeField]
     float fallspeed = 0.8f;
@@ -13,6 +18,7 @@ public class CarMovement : MonoBehaviour
 
     void Update()
     {
+        if (!isMoving) return;
         Vector2 movement = Vector2.down * fallspeed;
         transform.Translate(movement * fallspeed * Time.deltaTime);
     }
@@ -21,4 +27,10 @@ public class CarMovement : MonoBehaviour
     {
         Destroy(this.gameObject);
     }
+
+        public void StopMoving()
+    {
+        isMoving = false;
+    }
+
 }

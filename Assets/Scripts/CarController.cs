@@ -5,7 +5,7 @@ using Unity.Mathematics;
 public class CarController : MonoBehaviour
 {
     [SerializeField]
-    float speed = 1;
+    public float speed = 1;
 
     [SerializeField]
     GameObject boomPrefab;
@@ -28,6 +28,16 @@ public class CarController : MonoBehaviour
     void OnTriggerEnter2D(Collider2D collision)
     {
         Instantiate(boomPrefab, transform.position, quaternion.identity);
+
+        ScrollingBackground bg = FindObjectOfType<ScrollingBackground>();
+        if (bg != null)
+            bg.StopScrolling();
+
+        CarMovement cr = FindObjectOfType<CarMovement>();
+        if (cr != null)
+            cr.StopMoving();
+
         Destroy(this.gameObject);
     }
+    
 }
